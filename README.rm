@@ -1,0 +1,28 @@
+Laundry Mart Login Page
+
+Objective
+
+The objective of this project is to design a responsive and attractive Laundry Mart Login Page using HTML and CSS. The webpage is created by using Flexbox for layout alignment without using Bootstrap.
+
+Tools Used
+HTML5
+CSS3
+Visual Studio Code
+Features
+Responsive Login Page
+Flexbox Layout
+Centered Container (100vh)
+Left Side Image Section
+Right Side Login Form
+Email and Password Input Fields
+Forgot Password Link
+Login Button
+Register Now Option
+Clean and Modern User Interface
+Project Description
+
+This project is a simple Laundry Mart Login webpage. The page is divided into two sections. The left section displays a laundry-related image, while the right section contains the login form. Flexbox is used to align both sections properly, and the container is centered using justify-content, align-items, and height: 100vh. The webpage is developed only with HTML and CSS, without using any Bootstrap framework.
+
+Conclusion
+
+This project helped in understanding the use of Flexbox, responsive layouts, form design, and webpage alignment using HTML and CSS
